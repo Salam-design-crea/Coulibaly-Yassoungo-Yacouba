@@ -2,28 +2,106 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Ma première page web</title>
+    <title>Coulibaly Yassoungo Yacouba | Infographiste</title>
 
     <style>
         body {
+            margin: 0;
             font-family: Arial, sans-serif;
-            background-color: #f2f2f2;
+            background: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 50px 20px;
             text-align: center;
-            padding: 40px;
         }
-        h1 {
-            color: #2c3e50;
+        header img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid white;
         }
-        p {
+        header h1 {
+            margin: 20px 0 5px;
+        }
+        header p {
             font-size: 18px;
+            color: #ddd;
+        }
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .about img {
+            width: 260px;
+            border-radius: 12px;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 14px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+        }
+        .whatsapp { background: #25D366; }
+        .facebook { background: #1877f2; }
+        .instagram { background: #e1306c; }
+
+        footer {
+            background: #2c3e50;
+            color: #ccc;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
         }
     </style>
 
 </head>
 <body>
 
-    <h1>Bienvenue sur ma page web</h1>
-    <p>Ceci est ma toute première page web.</p>
+    <!-- HEADER -->
+    <header>
+        <img src="photo.jpg" alt="Photo de profil">
+        <h1>Coulibaly Yassoungo Yacouba</h1>
+        <p>Infographiste • Web • Digital</p>
+
+        <a class="btn whatsapp" href="https://wa.me/2250704300368" target="_blank">WhatsApp</a>
+        <a class="btn facebook" href="#" target="_blank">Facebook</a>
+        <a class="btn instagram" href="#" target="_blank">Instagram</a>
+    </header>
+
+    <!-- A PROPOS -->
+    <section class="about">
+        <h2>À propos de moi</h2>
+        <p>
+            Je suis un jeune infographiste passionné par le digital et le web.
+            Je crée des visuels, des designs et maintenant des sites web modernes
+            pour aider les particuliers et entreprises à se démarquer.
+        </p>
+
+        <img src="photo2.jpg" alt="Photo complète">
+    </section>
+
+    <!-- CONTACT -->
+    <section>
+        <h2>Me contacter</h2>
+        <p>Disponible pour projets, collaborations et formations.</p>
+
+        <a class="btn whatsapp" href="https://wa.me/2250704300368" target="_blank">
+            Discuter sur WhatsApp
+        </a>
+    </section>
+
+    <footer>
+        © 2026 • Coulibaly Yassoungo Yacouba • Tous droits réservés
+    </footer>
 
 </body>
 </html>
